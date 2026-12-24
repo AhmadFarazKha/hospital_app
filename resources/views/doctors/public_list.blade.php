@@ -142,6 +142,15 @@ input:focus,select:focus{border-color:var(--gold);box-shadow:0 0 0 4px rgba(245,
 .fatima h3{font-size:clamp(1.6rem,4vw,2.3rem);font-weight:900}
 .fatima .role{color:var(--rose);font-weight:700;margin:6px 0 14px}
 .fatima p{color:var(--muted);max-width:640px}
+.tribute{margin-top:18px;padding:16px 20px;border-radius:18px;background:linear-gradient(135deg,rgba(14,124,134,.08),rgba(225,29,99,.08),rgba(242,181,68,.14));border:1px solid rgba(242,181,68,.45);font-weight:600;color:var(--ink)}
+.achieve{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:26px}
+.achieve .acard{background:#fff;border-radius:24px;padding:24px;box-shadow:0 14px 36px rgba(11,85,99,.10);border-top:6px solid var(--teal2);transition:.35s}
+.achieve .acard:nth-child(2n){border-top-color:var(--rose)}
+.achieve .acard:nth-child(3n){border-top-color:var(--gold)}
+.achieve .acard:hover{transform:translateY(-8px);box-shadow:0 24px 48px rgba(11,85,99,.18)}
+.achieve .aico{font-size:2rem;margin-bottom:10px}
+.achieve h4{font-size:1.05rem;margin-bottom:8px}
+.achieve p{color:var(--muted);font-size:.93rem}
 .doc-card{text-align:center}
 .avatar{width:96px;height:96px;margin:0 auto 18px;border-radius:50%;display:grid;place-items:center;font-size:2.2rem;font-weight:900;color:#fff;background:var(--grad);box-shadow:0 16px 34px rgba(14,124,134,.35);border:5px solid #fff;transition:.35s}
 .doc-card:hover .avatar{transform:scale(1.1) rotate(5deg)}
@@ -326,14 +335,27 @@ footer a{font-weight:700;color:var(--gold2)}
       <div class="mono">FM</div>
       <div>
         <h3>Dr. Fatima Mashal</h3>
-        <div class="role" data-en="Chief Administrator · Senior Administrator, NIRM Islamabad" data-ur="چیف ایڈمنسٹریٹر · سینئر ایڈمنسٹریٹر، این آئی آر ایم اسلام آباد">Chief Administrator · Senior Administrator, NIRM Islamabad</div>
-        <p data-en="“Every mother who walks through our door deserves respect, clear guidance and safe, gentle care — at Bani Gala and at G-11 Markaz alike. That is the promise of Noor Clinic.”" data-ur="”ہر ماں جو ہمارے دروازے سے آئے، عزت، واضح رہنمائی اور محفوظ، نرم دیکھ بھال کی حقدار ہے — بنی گالہ میں بھی اور جی الیون مرکز میں بھی۔ یہی نور کلینک کا وعدہ ہے۔“">“Every mother who walks through our door deserves respect, clear guidance and safe, gentle care — at Bani Gala and at G-11 Markaz alike. That is the promise of Noor Clinic.”</p>
+        <div class="role" data-en="Director (Administration), NIRM Islamabad · Chief Administrator, Noor Clinic" data-ur="ڈائریکٹر (ایڈمنسٹریشن)، این آئی آر ایم اسلام آباد · چیف ایڈمنسٹریٹر، نور کلینک">Director (Administration), NIRM Islamabad · Chief Administrator, Noor Clinic</div>
+        <p data-en="Dr. Fatima is not an ordinary lady doctor — she is a senior officer and administrator at NIRM, the National Institute of Rehabilitation Medicine, G-8/2 Islamabad, Pakistan's federal tertiary rehabilitation institute under the Ministry of National Health Services, and the guiding heart of Noor Clinic at Bani Gala and G-11." data-ur="ڈاکٹر فاطمہ کوئی عام لیڈی ڈاکٹر نہیں — وہ این آئی آر ایم، نیشنل انسٹی ٹیوٹ آف ری ہیبلیٹیشن میڈیسن، جی-8/2 اسلام آباد میں سینئر افسر اور ایڈمنسٹریٹر ہیں، جو وزارتِ قومی صحت کے تحت پاکستان کا وفاقی بحالی کا ادارہ ہے، اور بنی گالہ و جی الیون میں نور کلینک کی رہنما روح ہیں۔">Dr. Fatima is not an ordinary lady doctor — she is a senior officer and administrator at NIRM, the National Institute of Rehabilitation Medicine, G-8/2 Islamabad, Pakistan's federal tertiary rehabilitation institute under the Ministry of National Health Services, and the guiding heart of Noor Clinic at Bani Gala and G-11.</p>
+        <p style="margin-top:12px" data-en="“Every mother who walks through our door deserves respect, clear guidance and safe, gentle care — at Bani Gala and at G-11 Markaz alike. That is the promise of Noor Clinic.”" data-ur="”ہر ماں جو ہمارے دروازے سے آئے، عزت، واضح رہنمائی اور محفوظ، نرم دیکھ بھال کی حقدار ہے — بنی گالہ میں بھی اور جی الیون مرکز میں بھی۔ یہی نور کلینک کا وعدہ ہے۔“">“Every mother who walks through our door deserves respect, clear guidance and safe, gentle care — at Bani Gala and at G-11 Markaz alike. That is the promise of Noor Clinic.”</p>
+        <div class="tribute" data-en="🌸 A lifetime of service — countless patients and families have found hope, recovery and new life through her care and leadership." data-ur="🌸 خدمت بھری زندگی — بے شمار مریضوں اور خاندانوں کو ان کی دیکھ بھال اور قیادت سے امید، صحت یابی اور نئی زندگی ملی۔">🌸 A lifetime of service — countless patients and families have found hope, recovery and new life through her care and leadership.</div>
         <p style="margin-top:12px"><span class="tag" data-en="Please confirm sitting days &amp; timings by phone" data-ur="براہ کرم بیٹھنے کے دن اور اوقات فون پر تصدیق کریں">Please confirm sitting days &amp; timings by phone</span></p>
         <div class="cta-row" style="margin-top:22px">
           <a class="btn btn-rose" href="#book">🎟️ <span data-en="Book a visit" data-ur="ملاقات بک کریں">Book a visit</span></a>
           <a class="btn btn-wa" href="https://wa.me/923335371687?text=Assalamualaikum%2C%20I%20want%20to%20book%20a%20visit%20at%20Noor%20Clinic." target="_blank" rel="noopener">💬 WhatsApp</a>
         </div>
       </div>
+    </div>
+
+    <h3 class="reveal" style="margin:44px 0 6px;font-size:1.5rem;font-weight:800;text-align:center">🏆 <span data-en="Her leadership &amp; achievements" data-ur="ان کی قیادت اور کامیابیاں">Her leadership &amp; achievements</span></h3>
+    <p class="sub reveal" data-en="A well-experienced doctor and administrator, honoured for service at national level." data-ur="ایک تجربہ کار ڈاکٹر اور ایڈمنسٹریٹر، قومی سطح پر خدمات کے لیے معزز۔">A well-experienced doctor and administrator, honoured for service at national level.</p>
+    <div class="achieve">
+      <div class="acard reveal"><div class="aico">🏛️</div><h4 data-en="Director (Administration), NIRM" data-ur="ڈائریکٹر (ایڈمنسٹریشن)، این آئی آر ایم">Director (Administration), NIRM</h4><p data-en="Senior leadership of a national institute serving around 160,000 outpatients in 10 months (institute scale)." data-ur="قومی ادارے کی سینئر قیادت، جہاں 10 ماہ میں تقریباً 160,000 بیرونی مریض آئے (ادارے کا پیمانہ)۔">Senior leadership of a national institute serving around 160,000 outpatients in 10 months (institute scale).</p></div>
+      <div class="acard reveal"><div class="aico">🛡️</div><h4 data-en="Patient-safety leadership" data-ur="مریض کی حفاظت کی قیادت">Patient-safety leadership</h4><p data-en="Part of the leadership reviewing surgical services to improve coordination, patient safety and quality of care." data-ur="جراحی خدمات کا جائزہ لینے والی قیادت کا حصہ، تاکہ ہم آہنگی، مریض کی حفاظت اور دیکھ بھال کا معیار بہتر ہو۔">Part of the leadership reviewing surgical services to improve coordination, patient safety and quality of care.</p></div>
+      <div class="acard reveal"><div class="aico">💊</div><h4 data-en="Pharmacovigilance champion" data-ur="ادویات کی حفاظت کی علمبردار">Pharmacovigilance champion</h4><p data-en="Presented staff training on adverse drug reaction reporting — “patient safety always comes first.”" data-ur="ادویات کے مضر اثرات کی رپورٹنگ پر عملے کی تربیت پیش کی — ”مریض کی حفاظت ہمیشہ سب سے پہلے۔“">Presented staff training on adverse drug reaction reporting — “patient safety always comes first.”</p></div>
+      <div class="acard reveal"><div class="aico">🎤</div><h4 data-en="National voice for rehabilitation" data-ur="بحالی کے لیے قومی آواز">National voice for rehabilitation</h4><p data-en="Speaker at the ICRC STEP-PAK national consultation on equitable physical rehabilitation in Pakistan." data-ur="پاکستان میں منصفانہ جسمانی بحالی پر آئی سی آر سی اسٹیپ-پاک قومی مشاورت میں مقرر۔">Speaker at the ICRC STEP-PAK national consultation on equitable physical rehabilitation in Pakistan.</p></div>
+      <div class="acard reveal"><div class="aico">🌟</div><h4 data-en="Staff development &amp; safety" data-ur="عملے کی ترقی اور حفاظت">Staff development &amp; safety</h4><p data-en="Opened firefighting and fire-prevention training, honoured physiotherapists on World Physiotherapy Day, and is advancing physiotherapy recognition and house-job plans." data-ur="آگ بجھانے اور آگ سے بچاؤ کی تربیت کا افتتاح کیا، ورلڈ فزیوتھراپی ڈے پر فزیوتھراپسٹس کو سراہا، اور فزیوتھراپی کی شناخت و ہاؤس جاب منصوبوں کو آگے بڑھا رہی ہیں۔">Opened firefighting and fire-prevention training, honoured physiotherapists on World Physiotherapy Day, and is advancing physiotherapy recognition and house-job plans.</p></div>
+      <div class="acard reveal"><div class="aico">🤝</div><h4 data-en="Trusted by the Health Ministry" data-ur="وزارتِ صحت کا اعتماد">Trusted by the Health Ministry</h4><p data-en="Briefed Health Ministry officials on NIRM facilities and operations during an official inspection." data-ur="سرکاری معائنے کے دوران وزارتِ صحت کے افسران کو این آئی آر ایم کی سہولتوں اور امور پر بریفنگ دی۔">Briefed Health Ministry officials on NIRM facilities and operations during an official inspection.</p></div>
     </div>
 
     @if(!empty($groups) && count($groups))
