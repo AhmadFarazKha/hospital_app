@@ -281,6 +281,64 @@ svg{shape-rendering:geometricPrecision;text-rendering:optimizeLegibility}
 .petal::after{content:"";position:absolute;inset:8% 46% 8% 46%;border-radius:99px;background:linear-gradient(180deg,rgba(255,255,255,.75),rgba(136,19,55,.55));transform:rotate(38deg)}
 .flower-decor,.flower-divider svg{filter:drop-shadow(0 6px 10px rgba(0,0,0,.32))}
 @media(min-resolution:2dppx){.card,.fatima,.book-panel{border-width:1.5px}}
+
+/* ===== Award polish + Mother's Smart Tools (2026-12-24) ===== */
+.eyebrow{display:inline-block;letter-spacing:.22em;text-transform:uppercase;font-size:.72rem;font-weight:800;color:var(--rose);background:#fff;border:2px solid #fbcfe8;padding:7px 16px;border-radius:999px;margin-bottom:16px;box-shadow:0 8px 20px rgba(225,29,99,.12)}
+.center{text-align:center}
+.trust-strip{background:linear-gradient(90deg,#07333d,var(--teal) 40%,#9d174d);color:#fff;overflow:hidden;padding:14px 0;border-top:3px solid var(--gold);border-bottom:3px solid var(--gold)}
+.trust-track{display:flex;gap:44px;width:max-content;animation:marquee 34s linear infinite;font-weight:700;white-space:nowrap}
+.trust-track span{display:inline-flex;gap:10px;align-items:center}
+@keyframes marquee{to{transform:translateX(-50%)}}
+body.ur .trust-track{animation-direction:reverse}
+.journey{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px;margin-top:8px}
+.jstep{background:#fff;border:2px solid rgba(11,85,99,.14);border-radius:26px;padding:28px 24px;position:relative;box-shadow:0 14px 34px rgba(11,85,99,.10);transition:.3s}
+.jstep:hover{transform:translateY(-7px);border-color:var(--gold);box-shadow:0 24px 44px rgba(225,29,99,.16)}
+.jstep .n{position:absolute;top:-16px;inset-inline-start:22px;width:38px;height:38px;border-radius:50%;background:var(--grad2);color:#fff;font-weight:900;display:grid;place-items:center;border:3px solid #fff;box-shadow:0 8px 18px rgba(225,29,99,.35)}
+.jstep .ico{font-size:2.1rem;margin:8px 0 10px}
+.jstep p{color:var(--muted);font-size:.94rem}
+.tools-sec{background:radial-gradient(700px 360px at 90% 0%,#fde68a66,transparent 60%),radial-gradient(700px 420px at 0% 100%,#fbcfe866,transparent 60%),linear-gradient(180deg,#fff8f5,#fff1f2 55%,#ecfdf5)}
+.tool-filters{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:6px 0 30px}
+.tool-filters button{border:2px solid var(--teal2);background:#fff;color:var(--teal);font-family:inherit;font-weight:800;padding:11px 22px;border-radius:999px;cursor:pointer;min-height:48px;transition:.25s}
+.tool-filters button:hover{transform:translateY(-2px)}
+.tool-filters button.on{background:var(--grad);color:#fff;border-color:transparent;box-shadow:0 12px 26px rgba(11,85,99,.28)}
+.tools-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.tool{background:#fff;border:2px solid rgba(11,85,99,.14);border-radius:28px;padding:28px;box-shadow:0 16px 38px rgba(11,85,99,.10);transition:.3s;position:relative;overflow:hidden}
+.tool::before{content:"";position:absolute;inset:0 0 auto;height:7px;background:linear-gradient(90deg,var(--teal3),var(--rose),var(--gold))}
+.tool:hover{transform:translateY(-6px);border-color:var(--gold);box-shadow:0 26px 50px rgba(225,29,99,.16)}
+.tool.hide{display:none}
+.tool .ico{width:62px;height:62px;border-radius:20px;display:grid;place-items:center;font-size:1.9rem;background:linear-gradient(140deg,#ecfdf5,#fce7f3);border:2px solid #fbcfe8;margin-bottom:14px}
+.tool h3{font-size:1.18rem;margin-bottom:6px}
+.tool p{color:var(--muted);font-size:.93rem;margin-bottom:14px}
+.tool .field{margin-bottom:12px}
+.tool label{display:block;font-weight:700;font-size:.86rem;margin-bottom:6px;color:var(--teal)}
+.tool input,.tool select{width:100%;padding:13px 15px;border:2px solid #d7e8e4;border-radius:14px;font-family:inherit;font-size:1rem;background:#fff;color:var(--ink);min-height:50px}
+.tool input:focus,.tool select:focus{outline:3px solid #fde68a;border-color:var(--rose)}
+.tool .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:420px){.tool .row2{grid-template-columns:1fr}}
+.tool .go-btn{width:100%;justify-content:center;margin-top:4px}
+.tresult{display:none;margin-top:16px;background:linear-gradient(140deg,#fef3c7,#fce7f3);border:2px solid #fcd34d;border-radius:18px;padding:18px;font-weight:600;line-height:1.85;font-size:.95rem}
+.tresult.show{display:block;animation:pop .45s cubic-bezier(.2,1.6,.4,1)}
+.tresult b{color:#9d174d}
+.disc{font-size:.8rem;color:var(--muted);margin-top:12px;line-height:1.6}
+.pbar{height:16px;background:#fff;border:2px solid #f9a8d4;border-radius:999px;overflow:hidden;margin:10px 0}
+.pbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--teal3),var(--rose),var(--gold));border-radius:999px;transition:width .9s cubic-bezier(.2,1.2,.4,1)}
+input[type=range]{accent-color:var(--rose);padding:0!important;border:0!important;min-height:44px}
+.big-tap{width:100%;min-height:74px;border:0;border-radius:22px;background:var(--grad2);color:#fff;font-family:inherit;font-size:1.15rem;font-weight:900;cursor:pointer;box-shadow:0 16px 32px rgba(225,29,99,.32);transition:.18s}
+.big-tap:active{transform:scale(.97)}
+.big-tap:disabled{opacity:.55}
+.kick-num{font-size:3rem;font-weight:900;text-align:center;color:var(--rose);line-height:1.15}
+.check-list{display:grid;gap:9px;margin-top:6px}
+.check-list label{display:flex;gap:11px;align-items:center;background:#fff8f5;border:2px solid #fde8ef;border-radius:14px;padding:11px 14px;cursor:pointer;font-weight:600;color:var(--ink);margin:0}
+.check-list input{width:22px;height:22px;min-height:22px;accent-color:var(--rose)}
+.symptom-chips{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:6px}
+.symptom-chips button{border:2px solid #f9a8d4;background:#fff;color:#9d174d;font-family:inherit;font-weight:700;border-radius:999px;padding:10px 16px;cursor:pointer;min-height:46px;transition:.2s}
+.symptom-chips button:hover,.symptom-chips button.on{background:var(--rose);color:#fff;transform:translateY(-2px)}
+.symptom-chips button.red{border-color:#dc2626;color:#b91c1c}
+.symptom-chips button.red:hover{background:#dc2626;color:#fff}
+.mini-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.mini-actions a{flex:1;text-align:center;padding:13px 10px;border-radius:999px;font-weight:800;min-height:50px}
+@media(prefers-reduced-motion:reduce){.trust-track{animation:none}.tool,.jstep{transition:none}}
+
 </style>
 </head>
 <body>
@@ -359,6 +417,7 @@ svg{shape-rendering:geometricPrecision;text-rendering:optimizeLegibility}
       <a href="#book" data-en="Book" data-ur="بکنگ">Book</a>
       <a href="#doctors" data-en="Doctors" data-ur="ڈاکٹرز">Doctors</a>
       <a href="#lab" data-en="Lab &amp; Pharmacy" data-ur="لیب اور فارمیسی">Lab &amp; Pharmacy</a>
+      <a href="#tools" data-en="Smart Tools" data-ur="سمارٹ ٹولز">Smart Tools</a>
     </nav>
     <button class="lang-btn" id="langBtn" type="button">اردو</button>
   </div>
@@ -397,6 +456,25 @@ svg{shape-rendering:geometricPrecision;text-rendering:optimizeLegibility}
     </div>
   </div>
 </div>
+
+
+<div class="trust-strip" aria-hidden="true"><div class="trust-track" id="trustTrack">
+  <span>🌸 Bani Gala + G-11 Markaz</span><span>🚑 24/7 Emergency 051 2362908</span><span>🤰 Maternity &amp; women's health</span><span>🧪 Digital lab reports</span><span>💊 Mustafa Pharmacy G-11</span><span>🎟️ Smart token booking</span><span>💬 WhatsApp 0333 5371687</span><span>👩‍⚕️ Led by Dr. Fatima, Director (Administration) NIRM</span>
+</div></div>
+
+<section id="journey" style="padding-bottom:20px">
+  <div class="wrap">
+    <div class="center reveal"><span class="eyebrow" data-en="What happens next" data-ur="آگے کیا ہوگا">What happens next</span></div>
+    <h2 class="sec reveal"><span data-en="Your visit," data-ur="آپ کی ملاقات،">Your visit,</span> <span class="grad-text" data-en="step by step" data-ur="قدم بہ قدم">step by step</span></h2>
+    <p class="sub reveal" data-en="No confusion, no long waiting in the dark. Here is exactly how care flows at Noor Clinic." data-ur="کوئی الجھن نہیں، اندھیرے میں لمبا انتظار نہیں۔ نور کلینک میں دیکھ بھال کا طریقہ یہ ہے۔">No confusion, no long waiting in the dark. Here is exactly how care flows at Noor Clinic.</p>
+    <div class="journey">
+      <div class="jstep reveal"><span class="n">1</span><div class="ico">💬</div><h3 data-en="Reach out" data-ur="رابطہ کریں">Reach out</h3><p data-en="Book your token here in seconds, or message us on WhatsApp. Choose Bani Gala or G-11 — whichever is nearer." data-ur="یہاں چند سیکنڈ میں ٹوکن بک کریں یا واٹس ایپ پر پیغام بھیجیں۔ بنی گالہ یا جی الیون — جو قریب ہو منتخب کریں۔">Book your token here in seconds, or message us on WhatsApp. Choose Bani Gala or G-11 — whichever is nearer.</p></div>
+      <div class="jstep reveal"><span class="n">2</span><div class="ico">👜</div><h3 data-en="Prepare calmly" data-ur="سکون سے تیاری">Prepare calmly</h3><p data-en="Use the Mother's Smart Tools below — due date, hospital bag, reminders — and bring your previous reports if you have them." data-ur="نیچے ماں کے سمارٹ ٹولز استعمال کریں — متوقع تاریخ، ہسپتال بیگ، یاد دہانی — اور پچھلی رپورٹس ہوں تو ساتھ لائیں۔">Use the Mother's Smart Tools below — due date, hospital bag, reminders — and bring your previous reports if you have them.</p></div>
+      <div class="jstep reveal"><span class="n">3</span><div class="ico">🌸</div><h3 data-en="Visit &amp; be heard" data-ur="آئیں اور سنی جائیں">Visit &amp; be heard</h3><p data-en="Show your token, watch the live queue, and meet the team. Every mother is listened to with respect and clear guidance." data-ur="اپنا ٹوکن دکھائیں، لائیو قطار دیکھیں اور ٹیم سے ملیں۔ ہر ماں کی بات عزت اور واضح رہنمائی کے ساتھ سنی جاتی ہے۔">Show your token, watch the live queue, and meet the team. Every mother is listened to with respect and clear guidance.</p></div>
+      <div class="jstep reveal"><span class="n">4</span><div class="ico">🏡</div><h3 data-en="Aftercare at home" data-ur="گھر پر دیکھ بھال">Aftercare at home</h3><p data-en="Digital lab reports, pharmacy refills on WhatsApp and visit reminders keep your care going after you go home." data-ur="ڈیجیٹل لیب رپورٹس، واٹس ایپ پر فارمیسی ریفل اور ملاقات کی یاد دہانی گھر جانے کے بعد بھی دیکھ بھال جاری رکھتی ہے۔">Digital lab reports, pharmacy refills on WhatsApp and visit reminders keep your care going after you go home.</p></div>
+    </div>
+  </div>
+</section>
 
 <section id="services">
   <div class="wrap">
@@ -593,6 +671,209 @@ svg{shape-rendering:geometricPrecision;text-rendering:optimizeLegibility}
       </div>
       <div class="calc-result" id="calcResult"></div>
       <p style="margin-top:14px;font-size:.88rem" data-en="General information only — please confirm your dates and visit plan with your doctor at Noor Clinic." data-ur="یہ عمومی معلومات ہے — براہ کرم اپنی تاریخیں اور ملاقاتوں کا منصوبہ نور کلینک میں ڈاکٹر سے تصدیق کریں۔">General information only — please confirm your dates and visit plan with your doctor at Noor Clinic.</p>
+    </div>
+  </div>
+</section>
+
+
+<section id="tools" class="tools-sec">
+  <div class="wrap">
+    <div class="flower-divider" aria-hidden="true"><svg class="rose-mini" viewBox="0 0 120 120"><use href="#roseBloom"/></svg><svg class="sun-mini" viewBox="0 0 120 120"><use href="#sunflowerBloom"/></svg><svg class="rose-mini" viewBox="0 0 120 120"><use href="#roseBloom"/></svg></div>
+    <div class="center reveal"><span class="eyebrow" data-en="Free • Private • Instant" data-ur="مفت • نجی • فوری">Free • Private • Instant</span></div>
+    <h2 class="sec reveal"><span data-en="Mother's" data-ur="ماں کے">Mother's</span> <span class="grad-text" data-en="Smart Tools" data-ur="سمارٹ ٹولز">Smart Tools</span> 🌻</h2>
+    <p class="sub reveal" data-en="Beautiful little automations for every mother — calculate, count, prepare and plan. Everything runs privately on your phone; nothing is sent anywhere." data-ur="ہر ماں کے لیے خوبصورت چھوٹی سہولتیں — حساب کریں، گنیں، تیاری کریں اور منصوبہ بنائیں۔ سب کچھ آپ کے فون پر نجی طور پر چلتا ہے۔">Beautiful little automations for every mother — calculate, count, prepare and plan. Everything runs privately on your phone; nothing is sent anywhere.</p>
+
+    <div class="tool-filters" id="toolFilters">
+      <button type="button" class="on" data-filter="all" data-en="All tools" data-ur="تمام ٹولز">All tools</button>
+      <button type="button" data-filter="pregnancy" data-en="🤰 Pregnancy" data-ur="🤰 حمل">🤰 Pregnancy</button>
+      <button type="button" data-filter="baby" data-en="👶 Baby" data-ur="👶 بچہ">👶 Baby</button>
+      <button type="button" data-filter="health" data-en="💚 Health" data-ur="💚 صحت">💚 Health</button>
+      <button type="button" data-filter="planning" data-en="📅 Planning" data-ur="📅 منصوبہ بندی">📅 Planning</button>
+    </div>
+
+    <div class="tools-grid">
+      <!-- 1 Ovulation -->
+      <div class="tool reveal" data-cat="planning pregnancy">
+        <div class="ico">🌸</div><h3 data-en="Ovulation &amp; fertile window" data-ur="اوویولیشن اور زرخیز دن">Ovulation &amp; fertile window</h3>
+        <p data-en="Planning a baby? Find your most fertile days from your last period and cycle length." data-ur="بچے کا منصوبہ ہے؟ آخری ماہواری اور سائیکل سے زرخیز دن معلوم کریں۔">Planning a baby? Find your most fertile days from your last period and cycle length.</p>
+        <div class="field"><label data-en="First day of last period" data-ur="آخری ماہواری کا پہلا دن">First day of last period</label><input type="date" id="ovLmp"></div>
+        <div class="field"><label data-en="Cycle length (days)" data-ur="سائیکل کی لمبائی (دن)">Cycle length (days)</label><input type="number" id="ovCycle" value="28" min="21" max="40"></div>
+        <button type="button" class="btn btn-rose go-btn" id="ovBtn">✨ <span data-en="Calculate" data-ur="حساب کریں">Calculate</span></button>
+        <div class="tresult" id="ovResult"></div>
+        <p class="disc" data-en="General information only — cycles vary. Confirm with your doctor." data-ur="عمومی معلومات — سائیکل مختلف ہو سکتے ہیں۔ ڈاکٹر سے تصدیق کریں۔">General information only — cycles vary. Confirm with your doctor.</p>
+      </div>
+
+      <!-- 2 Baby size -->
+      <div class="tool reveal" data-cat="pregnancy baby">
+        <div class="ico">🍋</div><h3 data-en="Baby size by week" data-ur="ہفتے کے حساب سے بچے کا سائز">Baby size by week</h3>
+        <p data-en="Slide to your week and see how big your baby is — compared to a fruit!" data-ur="اپنے ہفتے تک سلائیڈ کریں اور دیکھیں بچہ کتنا بڑا ہے — پھل سے موازنہ!">Slide to your week and see how big your baby is — compared to a fruit!</p>
+        <div class="field"><label><span data-en="Week" data-ur="ہفتہ">Week</span>: <b id="bsWeekLbl">20</b></label><input type="range" id="bsWeek" min="4" max="40" value="20"></div>
+        <div class="tresult show" id="bsResult"></div>
+        <p class="disc" data-en="Approximate averages — every baby grows at its own pace." data-ur="تقریبی اوسط — ہر بچہ اپنی رفتار سے بڑھتا ہے۔">Approximate averages — every baby grows at its own pace.</p>
+      </div>
+
+      <!-- 3 Kick counter -->
+      <div class="tool reveal" data-cat="pregnancy baby">
+        <div class="ico">👣</div><h3 data-en="Kick counter" data-ur="بچے کی حرکت گنیں">Kick counter</h3>
+        <p data-en="Sit comfortably and tap for every kick or roll. Aim: 10 movements, usually within 2 hours." data-ur="آرام سے بیٹھیں اور ہر حرکت پر ٹیپ کریں۔ ہدف: 10 حرکات، عموماً 2 گھنٹے میں۔">Sit comfortably and tap for every kick or roll. Aim: 10 movements, usually within 2 hours.</p>
+        <div class="kick-num" id="kickNum">0</div>
+        <div class="pbar"><i id="kickBar"></i></div>
+        <p class="center" style="margin:0 0 12px"><span data-en="Session time" data-ur="وقت">Session time</span>: <b id="kickTime">0:00</b></p>
+        <button type="button" class="big-tap" id="kickBtn">👣 <span data-en="Tap — baby kicked!" data-ur="ٹیپ — بچے نے حرکت کی!">Tap — baby kicked!</span></button>
+        <div class="mini-actions"><button type="button" class="btn btn-ghost" id="kickReset" style="flex:1;justify-content:center;color:var(--teal);border:2px solid var(--teal2)" data-en="Reset" data-ur="دوبارہ شروع">Reset</button><a href="tel:+92512362908" style="background:#dc2626;color:#fff" data-en="📞 Call clinic" data-ur="📞 کلینک کال">📞 Call clinic</a></div>
+        <div class="tresult" id="kickResult"></div>
+        <p class="disc" data-en="If movements feel much less than usual, do not wait — call Noor Clinic 051 2362908." data-ur="اگر حرکات معمول سے بہت کم لگیں تو انتظار نہ کریں — نور کلینک 051 2362908 پر کال کریں۔">If movements feel much less than usual, do not wait — call Noor Clinic 051 2362908.</p>
+      </div>
+
+      <!-- 4 Contraction timer -->
+      <div class="tool reveal" data-cat="pregnancy">
+        <div class="ico">⏱️</div><h3 data-en="Contraction timer" data-ur="درد کا ٹائمر">Contraction timer</h3>
+        <p data-en="Tap start when a contraction begins, stop when it ends. We track duration and gap for you." data-ur="درد شروع ہو تو اسٹارٹ، ختم ہو تو اسٹاپ دبائیں۔ ہم دورانیہ اور وقفہ گنیں گے۔">Tap start when a contraction begins, stop when it ends. We track duration and gap for you.</p>
+        <button type="button" class="big-tap" id="conBtn">▶ <span data-en="Contraction started" data-ur="درد شروع ہوا">Contraction started</span></button>
+        <div class="tresult" id="conResult"></div>
+        <div class="mini-actions"><a href="tel:+92512362908" style="background:#dc2626;color:#fff" data-en="📞 Call clinic now" data-ur="📞 ابھی کال کریں">📞 Call clinic now</a></div>
+        <p class="disc" data-en="Guide: contractions every 5 minutes, lasting 1 minute, for 1 hour (5-1-1) — call the clinic. In doubt, always call." data-ur="رہنمائی: ہر 5 منٹ بعد، 1 منٹ کا درد، 1 گھنٹے تک — کلینک کال کریں۔ شک ہو تو ہمیشہ کال کریں۔">Guide: contractions every 5 minutes, lasting 1 minute, for 1 hour (5-1-1) — call the clinic. In doubt, always call.</p>
+      </div>
+
+      <!-- 5 BMI -->
+      <div class="tool reveal" data-cat="health">
+        <div class="ico">⚖️</div><h3 data-en="BMI calculator" data-ur="بی ایم آئی کیلکولیٹر">BMI calculator</h3>
+        <p data-en="Know your Body Mass Index — a helpful starting point for healthy pregnancy planning." data-ur="اپنا باڈی ماس انڈیکس جانیں — صحت مند حمل کی منصوبہ بندی کا آغاز۔">Know your Body Mass Index — a helpful starting point for healthy pregnancy planning.</p>
+        <div class="row2">
+          <div class="field"><label data-en="Height (cm)" data-ur="قد (سینٹی میٹر)">Height (cm)</label><input type="number" id="bmiH" placeholder="160"></div>
+          <div class="field"><label data-en="Weight (kg)" data-ur="وزن (کلو)">Weight (kg)</label><input type="number" id="bmiW" placeholder="60"></div>
+        </div>
+        <button type="button" class="btn btn-rose go-btn" id="bmiBtn">✨ <span data-en="Calculate" data-ur="حساب کریں">Calculate</span></button>
+        <div class="tresult" id="bmiResult"></div>
+        <p class="disc" data-en="General guide for adults. In pregnancy, use your pre-pregnancy weight and ask your doctor." data-ur="بالغوں کے لیے عمومی رہنمائی۔ حمل میں حمل سے پہلے کا وزن استعمال کریں اور ڈاکٹر سے پوچھیں۔">General guide for adults. In pregnancy, use your pre-pregnancy weight and ask your doctor.</p>
+      </div>
+
+      <!-- 6 Weight gain -->
+      <div class="tool reveal" data-cat="pregnancy health">
+        <div class="ico">📈</div><h3 data-en="Pregnancy weight-gain guide" data-ur="حمل میں وزن بڑھنے کی رہنمائی">Pregnancy weight-gain guide</h3>
+        <p data-en="See the generally recommended total weight-gain range for your starting BMI." data-ur="اپنے ابتدائی بی ایم آئی کے مطابق تجویز کردہ وزن کی حد دیکھیں۔">See the generally recommended total weight-gain range for your starting BMI.</p>
+        <div class="field"><label data-en="Pre-pregnancy BMI" data-ur="حمل سے پہلے بی ایم آئی">Pre-pregnancy BMI</label><input type="number" step="0.1" id="wgBmi" placeholder="e.g. 22"></div>
+        <div class="field"><label><span data-en="Current week" data-ur="موجودہ ہفتہ">Current week</span>: <b id="wgWeekLbl">20</b></label><input type="range" id="wgWeek" min="4" max="40" value="20"></div>
+        <button type="button" class="btn btn-rose go-btn" id="wgBtn">✨ <span data-en="Show my guide" data-ur="رہنمائی دکھائیں">Show my guide</span></button>
+        <div class="tresult" id="wgResult"></div>
+        <p class="disc" data-en="General ranges for a single baby. Your doctor will personalise your target." data-ur="ایک بچے کے لیے عمومی حد۔ ڈاکٹر آپ کا ہدف ذاتی طور پر طے کریں گے۔">General ranges for a single baby. Your doctor will personalise your target.</p>
+      </div>
+
+      <!-- 7 Vaccination -->
+      <div class="tool reveal" data-cat="baby planning">
+        <div class="ico">💉</div><h3 data-en="Baby vaccination schedule" data-ur="بچے کے ٹیکوں کا شیڈول">Baby vaccination schedule</h3>
+        <p data-en="Enter baby's birth date and get milestone vaccination dates to confirm with the clinic." data-ur="بچے کی پیدائش کی تاریخ درج کریں اور ٹیکوں کی تاریخیں حاصل کریں۔">Enter baby's birth date and get milestone vaccination dates to confirm with the clinic.</p>
+        <div class="field"><label data-en="Baby's birth date" data-ur="بچے کی پیدائش کی تاریخ">Baby's birth date</label><input type="date" id="vacDob"></div>
+        <button type="button" class="btn btn-rose go-btn" id="vacBtn">✨ <span data-en="Make schedule" data-ur="شیڈول بنائیں">Make schedule</span></button>
+        <div class="tresult" id="vacResult"></div>
+        <p class="disc" data-en="Milestone guide only — confirm the exact EPI schedule and availability with Noor Clinic." data-ur="صرف رہنمائی — درست شیڈول نور کلینک سے تصدیق کریں۔">Milestone guide only — confirm the exact EPI schedule and availability with Noor Clinic.</p>
+      </div>
+
+      <!-- 8 Hospital bag -->
+      <div class="tool reveal" data-cat="pregnancy planning">
+        <div class="ico">👜</div><h3 data-en="Hospital bag checklist" data-ur="ہسپتال بیگ چیک لسٹ">Hospital bag checklist</h3>
+        <p data-en="Tick items as you pack. Watch your progress grow to 100%!" data-ur="پیک کرتے ہوئے نشان لگائیں۔ پیش رفت 100٪ تک دیکھیں!">Tick items as you pack. Watch your progress grow to 100%!</p>
+        <div class="pbar"><i id="bagBar"></i></div>
+        <p class="center" style="margin:0 0 12px"><b id="bagPct">0%</b> <span data-en="packed" data-ur="پیک ہو گیا">packed</span></p>
+        <div class="check-list" id="bagList">
+          <label><input type="checkbox"> <span data-en="CNIC &amp; clinic reports / ultrasound" data-ur="شناختی کارڈ اور رپورٹس / الٹراساؤنڈ">CNIC &amp; clinic reports / ultrasound</span></label>
+          <label><input type="checkbox"> <span data-en="Comfortable clothes for mother" data-ur="ماں کے آرام دہ کپڑے">Comfortable clothes for mother</span></label>
+          <label><input type="checkbox"> <span data-en="Baby clothes, cap &amp; blanket" data-ur="بچے کے کپڑے، ٹوپی اور کمبل">Baby clothes, cap &amp; blanket</span></label>
+          <label><input type="checkbox"> <span data-en="Diapers &amp; wipes" data-ur="ڈائپر اور وائپس">Diapers &amp; wipes</span></label>
+          <label><input type="checkbox"> <span data-en="Toiletries &amp; sanitary pads" data-ur="ضروریات اور پیڈز">Toiletries &amp; sanitary pads</span></label>
+          <label><input type="checkbox"> <span data-en="Phone charger &amp; some cash" data-ur="فون چارجر اور کچھ نقدی">Phone charger &amp; some cash</span></label>
+          <label><input type="checkbox"> <span data-en="Snacks &amp; water bottle" data-ur="ہلکی خوراک اور پانی کی بوتل">Snacks &amp; water bottle</span></label>
+          <label><input type="checkbox"> <span data-en="Medicines you are taking" data-ur="جو دوائیں لے رہی ہیں">Medicines you are taking</span></label>
+        </div>
+        <div class="mini-actions"><a id="bagWa" target="_blank" rel="noopener" href="https://wa.me/923335371687" style="background:#25d366;color:#06351f" data-en="💬 Share on WhatsApp" data-ur="💬 واٹس ایپ پر بھیجیں">💬 Share on WhatsApp</a></div>
+      </div>
+
+      <!-- 9 Water -->
+      <div class="tool reveal" data-cat="health pregnancy">
+        <div class="ico">💧</div><h3 data-en="Water intake calculator" data-ur="پانی پینے کا حساب">Water intake calculator</h3>
+        <p data-en="How many glasses of water a day? A simple guide from your body weight." data-ur="روزانہ کتنے گلاس پانی؟ آپ کے وزن سے سادہ رہنمائی۔">How many glasses of water a day? A simple guide from your body weight.</p>
+        <div class="field"><label data-en="Your weight (kg)" data-ur="آپ کا وزن (کلو)">Your weight (kg)</label><input type="number" id="watW" placeholder="60"></div>
+        <button type="button" class="btn btn-rose go-btn" id="watBtn">💧 <span data-en="Calculate" data-ur="حساب کریں">Calculate</span></button>
+        <div class="tresult" id="watResult"></div>
+        <p class="disc" data-en="General guide — needs rise in heat, fever, breastfeeding and pregnancy. Ask your doctor if unsure." data-ur="عمومی رہنمائی — گرمی، بخار، دودھ پلانے اور حمل میں ضرورت بڑھتی ہے۔">General guide — needs rise in heat, fever, breastfeeding and pregnancy. Ask your doctor if unsure.</p>
+      </div>
+
+      <!-- 10 Period tracker -->
+      <div class="tool reveal" data-cat="planning health">
+        <div class="ico">🌙</div><h3 data-en="Period tracker" data-ur="ماہواری ٹریکر">Period tracker</h3>
+        <p data-en="See your next three expected period dates at a glance." data-ur="اگلی تین متوقع ماہواری کی تاریخیں ایک نظر میں دیکھیں۔">See your next three expected period dates at a glance.</p>
+        <div class="field"><label data-en="First day of last period" data-ur="آخری ماہواری کا پہلا دن">First day of last period</label><input type="date" id="perLmp"></div>
+        <div class="field"><label data-en="Cycle length (days)" data-ur="سائیکل کی لمبائی (دن)">Cycle length (days)</label><input type="number" id="perCycle" value="28" min="21" max="40"></div>
+        <button type="button" class="btn btn-rose go-btn" id="perBtn">🌙 <span data-en="Show my dates" data-ur="تاریخیں دکھائیں">Show my dates</span></button>
+        <div class="tresult" id="perResult"></div>
+        <p class="disc" data-en="Estimates only. Irregular or missed periods — please talk to the doctor." data-ur="صرف اندازہ۔ بے قاعدہ یا چھوٹی ہوئی ماہواری پر ڈاکٹر سے بات کریں۔">Estimates only. Irregular or missed periods — please talk to the doctor.</p>
+      </div>
+
+      <!-- 11 Reminder maker -->
+      <div class="tool reveal" data-cat="planning">
+        <div class="ico">🔔</div><h3 data-en="Appointment reminder maker" data-ur="ملاقات کی یاد دہانی بنائیں">Appointment reminder maker</h3>
+        <p data-en="Pick date, time and service — we prepare a WhatsApp reminder request for you." data-ur="تاریخ، وقت اور خدمت منتخب کریں — ہم واٹس ایپ یاد دہانی تیار کریں گے۔">Pick date, time and service — we prepare a WhatsApp reminder request for you.</p>
+        <div class="row2">
+          <div class="field"><label data-en="Date" data-ur="تاریخ">Date</label><input type="date" id="remDate"></div>
+          <div class="field"><label data-en="Time" data-ur="وقت">Time</label><input type="time" id="remTime" value="11:00"></div>
+        </div>
+        <div class="field"><label data-en="Service" data-ur="خدمت">Service</label>
+          <select id="remSvc"><option>Antenatal check-up</option><option>Gynaecology consultation</option><option>General consultation</option><option>Lab test</option><option>Pharmacy refill</option><option>Baby vaccination</option></select></div>
+        <button type="button" class="btn btn-rose go-btn" id="remBtn">🔔 <span data-en="Make my reminder" data-ur="یاد دہانی بنائیں">Make my reminder</span></button>
+        <div class="tresult" id="remResult"></div>
+      </div>
+
+      <!-- 12 Symptom navigator -->
+      <div class="tool reveal" data-cat="health pregnancy">
+        <div class="ico">🩺</div><h3 data-en="Symptom quick-help" data-ur="علامات میں فوری رہنمائی">Symptom quick-help</h3>
+        <p data-en="Tap your concern for calm guidance on what to do next. This does not diagnose." data-ur="اپنی پریشانی پر ٹیپ کریں اور اگلا قدم جانیں۔ یہ تشخیص نہیں ہے۔">Tap your concern for calm guidance on what to do next. This does not diagnose.</p>
+        <div class="symptom-chips" id="symChips">
+          <button type="button" data-sym="nausea">🤢 Nausea</button>
+          <button type="button" data-sym="backpain">🦴 Back pain</button>
+          <button type="button" data-sym="swelling">🦶 Swelling</button>
+          <button type="button" data-sym="headache">🤕 Headache</button>
+          <button type="button" data-sym="fever">🌡️ Fever</button>
+          <button type="button" class="red" data-sym="bleeding">🩸 Bleeding</button>
+          <button type="button" class="red" data-sym="lessmove">👣 Baby moving less</button>
+          <button type="button" class="red" data-sym="water">💦 Water leaking</button>
+        </div>
+        <div class="tresult" id="symResult"></div>
+        <div class="mini-actions"><a href="#book" style="background:var(--teal2);color:#fff" data-en="🎟️ Book a visit" data-ur="🎟️ ملاقات بک کریں">🎟️ Book a visit</a><a href="tel:+92512362908" style="background:#dc2626;color:#fff" data-en="📞 Emergency call" data-ur="📞 ایمرجنسی کال">📞 Emergency call</a></div>
+        <p class="disc" data-en="Red-flag symptoms need immediate care — call 051 2362908 or come to Noor Clinic at once." data-ur="خطرے کی علامات میں فوری دیکھ بھال ضروری ہے — 051 2362908 پر کال کریں یا فوراً نور کلینک آئیں۔">Red-flag symptoms need immediate care — call 051 2362908 or come to Noor Clinic at once.</p>
+      </div>
+
+      <!-- 13 Lab report status -->
+      <div class="tool reveal" data-cat="health planning">
+        <div class="ico">🧪</div><h3 data-en="Lab report status" data-ur="لیب رپورٹ کی صورتحال">Lab report status</h3>
+        <p data-en="Enter your lab token to check status, or ask for your digital report on WhatsApp." data-ur="اپنا لیب ٹوکن درج کریں یا واٹس ایپ پر ڈیجیٹل رپورٹ مانگیں۔">Enter your lab token to check status, or ask for your digital report on WhatsApp.</p>
+        <div class="field"><label data-en="Lab token (e.g. LAB-1234)" data-ur="لیب ٹوکن">Lab token (e.g. LAB-1234)</label><input type="text" id="labToken" placeholder="LAB-1234"></div>
+        <button type="button" class="btn btn-rose go-btn" id="labBtn">🧪 <span data-en="Check status" data-ur="صورتحال دیکھیں">Check status</span></button>
+        <div class="tresult" id="labResult"></div>
+        <p class="disc" data-en="Demo lookup on this page — final report confirmation is always from the clinic on WhatsApp/phone." data-ur="یہ ڈیمو تلاش ہے — حتمی تصدیق ہمیشہ کلینک سے واٹس ایپ/فون پر ہوگی۔">Demo lookup on this page — final report confirmation is always from the clinic on WhatsApp/phone.</p>
+      </div>
+
+      <!-- 14 Pharmacy refill date -->
+      <div class="tool reveal" data-cat="health planning">
+        <div class="ico">💊</div><h3 data-en="Pharmacy refill reminder" data-ur="دوائی ریفل یاد دہانی">Pharmacy refill reminder</h3>
+        <p data-en="Tell us your tablets and daily dose — we calculate your refill date." data-ur="گولیاں اور روزانہ خوراک بتائیں — ہم ریفل کی تاریخ گنیں گے۔">Tell us your tablets and daily dose — we calculate your refill date.</p>
+        <div class="row2">
+          <div class="field"><label data-en="Tablets you have" data-ur="موجود گولیاں">Tablets you have</label><input type="number" id="refTabs" placeholder="30"></div>
+          <div class="field"><label data-en="Tablets per day" data-ur="روزانہ گولیاں">Tablets per day</label><input type="number" id="refDose" placeholder="1"></div>
+        </div>
+        <button type="button" class="btn btn-rose go-btn" id="refBtn">💊 <span data-en="Calculate refill date" data-ur="ریفل تاریخ گنیں">Calculate refill date</span></button>
+        <div class="tresult" id="refResult"></div>
+        <p class="disc" data-en="Never stop or change prescribed medicine without your doctor's advice." data-ur="ڈاکٹر کے مشورے کے بغیر دوائی بند یا تبدیل نہ کریں۔">Never stop or change prescribed medicine without your doctor's advice.</p>
+      </div>
+
+      <!-- 15 Due date shortcut card -->
+      <div class="tool reveal" data-cat="pregnancy">
+        <div class="ico">👶</div><h3 data-en="Pregnancy due-date calculator" data-ur="ڈیلیوری کی متوقع تاریخ">Pregnancy due-date calculator</h3>
+        <p data-en="Our most-loved tool: due date, current week, trimester, days left and visit weeks — with progress bar." data-ur="سب سے پسندیدہ ٹول: متوقع تاریخ، موجودہ ہفتہ، سہ ماہی، باقی دن اور معائنوں کے ہفتے۔">Our most-loved tool: due date, current week, trimester, days left and visit weeks — with progress bar.</p>
+        <div class="field"><label data-en="First day of last period" data-ur="آخری ماہواری کا پہلا دن">First day of last period</label><input type="date" id="dueLmp2"></div>
+        <button type="button" class="btn btn-rose go-btn" id="dueBtn2">👶 <span data-en="Calculate my due date" data-ur="متوقع تاریخ گنیں">Calculate my due date</span></button>
+        <div class="tresult" id="dueResult2"></div>
+        <p class="disc" data-en="General information only — confirm dates and visit plan with your doctor." data-ur="عمومی معلومات — تاریخیں اور منصوبہ ڈاکٹر سے تصدیق کریں۔">General information only — confirm dates and visit plan with your doctor.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -876,6 +1157,236 @@ svg{shape-rendering:geometricPrecision;text-rendering:optimizeLegibility}
       document.body.classList.toggle('anim-paused', document.hidden);
     });
   }
+
+  /* ===== Mother's Smart Tools ===== */
+  function $(id){ return document.getElementById(id); }
+  function fmtD(d){ return d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',year:'numeric'}); }
+  function addDays(d,n){ return new Date(d.getTime()+n*86400000); }
+  function show(id,html){ var b=$(id); if(!b) return; b.innerHTML=html; b.classList.remove('show'); void b.offsetWidth; b.classList.add('show'); }
+  function needDate(id){ show(id, lang==='ur' ? 'براہ کرم پہلے تاریخ منتخب کریں۔' : 'Please select a date first. 🌸'); }
+  function waLink(msg){ return 'https://wa.me/923335371687?text='+encodeURIComponent(msg); }
+
+  /* Trust marquee: duplicate for seamless loop */
+  var tt=$('trustTrack'); if(tt){ tt.innerHTML += tt.innerHTML; }
+
+  /* Tool filters */
+  document.querySelectorAll('#toolFilters button').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      document.querySelectorAll('#toolFilters button').forEach(function(b){b.classList.remove('on')});
+      btn.classList.add('on');
+      var f=btn.getAttribute('data-filter');
+      document.querySelectorAll('.tools-grid .tool').forEach(function(card){
+        var cats=(card.getAttribute('data-cat')||'').split(' ');
+        card.classList.toggle('hide', f!=='all' && cats.indexOf(f)===-1);
+      });
+    });
+  });
+
+  /* Due date (enhanced, both cards share logic) */
+  function dueCalc(inputId,resultId){
+    var v=$(inputId).value; if(!v){ needDate(resultId); return; }
+    var lmp=new Date(v+'T00:00:00'), due=addDays(lmp,280);
+    var days=Math.floor((Date.now()-lmp.getTime())/86400000);
+    var week=Math.max(0,Math.min(42,Math.floor(days/7)));
+    var left=Math.max(0,280-days);
+    var tri=week<14?1:(week<28?2:3);
+    var pct=Math.max(0,Math.min(100,Math.round(days/280*100)));
+    var visits=[12,16,20,24,28,32,36,38,40].filter(function(w){return w>week});
+    var html=(lang==='ur'
+      ? '👶 متوقع ڈیلیوری: <b>'+fmtD(due)+'</b><br>🤰 ہفتہ <b>'+week+'</b> • سہ ماہی <b>'+tri+'</b> • باقی دن <b>'+left+'</b>'
+      : '👶 Estimated due date: <b>'+fmtD(due)+'</b><br>🤰 Week <b>'+week+'</b> • Trimester <b>'+tri+'</b> • <b>'+left+' days</b> to go');
+    html+='<div class="pbar"><i id="dueBar'+resultId+'"></i></div>';
+    if(visits.length) html+=(lang==='ur'?'📅 آئندہ معائنوں کے ہفتے: ':'📅 Upcoming antenatal visit weeks: ')+'<b>'+visits.join(', ')+'</b>';
+    show(resultId,html);
+    setTimeout(function(){ var bar=$('dueBar'+resultId); if(bar) bar.style.width=pct+'%'; },60);
+  }
+  if($('dueBtn2')) $('dueBtn2').addEventListener('click',function(){ dueCalc('dueLmp2','dueResult2'); });
+
+  /* Ovulation */
+  if($('ovBtn')) $('ovBtn').addEventListener('click',function(){
+    var v=$('ovLmp').value; if(!v){ needDate('ovResult'); return; }
+    var cycle=Math.max(21,Math.min(40,parseInt($('ovCycle').value,10)||28));
+    var lmp=new Date(v+'T00:00:00');
+    var ov=addDays(lmp,cycle-14), fStart=addDays(ov,-5), fEnd=addDays(ov,1);
+    var nextP=addDays(lmp,cycle), test=addDays(nextP,1);
+    show('ovResult', lang==='ur'
+      ? '🌸 زرخیز دن: <b>'+fmtD(fStart)+' — '+fmtD(fEnd)+'</b><br>🥚 اوویولیشن: <b>'+fmtD(ov)+'</b><br>🌙 اگلی ماہواری: <b>'+fmtD(nextP)+'</b><br>🧪 حمل ٹیسٹ کا دن: <b>'+fmtD(test)+'</b>'
+      : '🌸 Fertile window: <b>'+fmtD(fStart)+' — '+fmtD(fEnd)+'</b><br>🥚 Ovulation day: <b>'+fmtD(ov)+'</b><br>🌙 Next period: <b>'+fmtD(nextP)+'</b><br>🧪 Pregnancy test day: <b>'+fmtD(test)+'</b>');
+  });
+
+  /* Baby size */
+  var babySizes={4:['🌱 Poppy seed','~2 mm','—'],6:['🫘 Lentil','~6 mm','—'],8:['🫐 Raspberry','1.6 cm','1 g'],10:['🍓 Strawberry','3.1 cm','4 g'],12:['🍋 Lime','5.4 cm','14 g'],14:['🍋 Lemon','8.7 cm','43 g'],16:['🥑 Avocado','11.6 cm','100 g'],18:['🫑 Bell pepper','14.2 cm','190 g'],20:['🍌 Banana','25.7 cm','300 g'],22:['🥭 Mango','27.8 cm','430 g'],24:['🌽 Corn cob','30 cm','600 g'],26:['🥬 Lettuce head','35.6 cm','760 g'],28:['🍆 Eggplant','37.6 cm','1 kg'],30:['🥥 Coconut','39.9 cm','1.3 kg'],32:['🍍 Pineapple','42.4 cm','1.7 kg'],34:['🍈 Melon','45 cm','2.1 kg'],36:['🥬 Romaine lettuce','47.4 cm','2.6 kg'],38:['🎃 Small pumpkin','49.8 cm','3.1 kg'],40:['🍉 Watermelon','51.2 cm','3.5 kg']};
+  function babySize(){
+    var w=parseInt($('bsWeek').value,10); $('bsWeekLbl').textContent=w;
+    var keys=Object.keys(babySizes).map(Number).sort(function(a,b){return a-b});
+    var k=keys[0]; keys.forEach(function(x){ if(x<=w) k=x; });
+    var s=babySizes[k];
+    show('bsResult','<span style="font-size:1.5rem">'+s[0]+'</span><br>'+(lang==='ur'?'تقریبی لمبائی':'Approx. length')+': <b>'+s[1]+'</b> • '+(lang==='ur'?'وزن':'Weight')+': <b>'+s[2]+'</b>');
+  }
+  if($('bsWeek')){ $('bsWeek').addEventListener('input',babySize); babySize(); }
+
+  /* Kick counter */
+  var kicks=0,kickStart=null,kickTimer=null;
+  function kickTick(){
+    if(!kickStart) return;
+    var s=Math.floor((Date.now()-kickStart)/1000);
+    $('kickTime').textContent=Math.floor(s/60)+':'+('0'+(s%60)).slice(-2);
+  }
+  if($('kickBtn')) $('kickBtn').addEventListener('click',function(){
+    if(!kickStart){ kickStart=Date.now(); kickTimer=setInterval(kickTick,1000); }
+    kicks++; $('kickNum').textContent=kicks;
+    $('kickBar').style.width=Math.min(100,kicks*10)+'%';
+    if(kicks>=10){
+      clearInterval(kickTimer);
+      var mins=Math.max(1,Math.round((Date.now()-kickStart)/60000));
+      show('kickResult', lang==='ur'
+        ? '🎉 ماشاءاللہ! 10 حرکات تقریباً <b>'+mins+' منٹ</b> میں مکمل۔ بچہ فعال ہے۔'
+        : '🎉 MashAllah! 10 movements in about <b>'+mins+' minutes</b>. Baby is active and well.');
+    }
+  });
+  if($('kickReset')) $('kickReset').addEventListener('click',function(){
+    kicks=0; kickStart=null; clearInterval(kickTimer);
+    $('kickNum').textContent='0'; $('kickBar').style.width='0'; $('kickTime').textContent='0:00';
+    $('kickResult').classList.remove('show');
+  });
+
+  /* Contraction timer */
+  var conStart=null,conLastStart=null,conCount=0;
+  if($('conBtn')) $('conBtn').addEventListener('click',function(){
+    var btn=$('conBtn');
+    if(!conStart){
+      conStart=Date.now(); conCount++;
+      var gap=conLastStart?Math.round((conStart-conLastStart)/60000):null;
+      conLastStart=conStart;
+      btn.innerHTML='⏹ <span>'+(lang==='ur'?'درد ختم ہوا':'Contraction ended')+'</span>';
+      show('conResult',(lang==='ur'?'⏱️ درد نمبر ':'⏱️ Contraction #')+'<b>'+conCount+'</b> '+(lang==='ur'?'شروع…':'started…')+(gap!==null?'<br>'+(lang==='ur'?'پچھلے درد سے وقفہ':'Gap since last')+': <b>'+gap+' min</b>':''));
+    } else {
+      var dur=Math.round((Date.now()-conStart)/1000); conStart=null;
+      btn.innerHTML='▶ <span>'+(lang==='ur'?'درد شروع ہوا':'Contraction started')+'</span>';
+      show('conResult',(lang==='ur'?'✅ درد نمبر ':'✅ Contraction #')+'<b>'+conCount+'</b> • '+(lang==='ur'?'دورانیہ':'Duration')+': <b>'+dur+' '+(lang==='ur'?'سیکنڈ':'seconds')+'</b><br>'+(lang==='ur'?'اگلے درد پر دوبارہ اسٹارٹ دبائیں۔ 5-1-1 ہو تو کلینک کال کریں۔':'Tap start at the next contraction. If 5-1-1, call the clinic.'));
+    }
+  });
+
+  /* BMI */
+  if($('bmiBtn')) $('bmiBtn').addEventListener('click',function(){
+    var h=parseFloat($('bmiH').value),w=parseFloat($('bmiW').value);
+    if(!h||!w){ show('bmiResult',lang==='ur'?'براہ کرم قد اور وزن درج کریں۔':'Please enter height and weight. 🌸'); return; }
+    var bmi=w/Math.pow(h/100,2);
+    var cat=bmi<18.5?'Underweight':(bmi<25?'Healthy range':(bmi<30?'Overweight':'Obese range'));
+    var catUr=bmi<18.5?'کم وزن':(bmi<25?'صحت مند حد':(bmi<30?'زیادہ وزن':'موٹاپے کی حد'));
+    show('bmiResult','⚖️ BMI: <b>'+bmi.toFixed(1)+'</b> — <b>'+(lang==='ur'?catUr:cat)+'</b>');
+  });
+
+  /* Weight gain */
+  if($('wgWeek')) $('wgWeek').addEventListener('input',function(){ $('wgWeekLbl').textContent=$('wgWeek').value; });
+  if($('wgBtn')) $('wgBtn').addEventListener('click',function(){
+    var bmi=parseFloat($('wgBmi').value);
+    if(!bmi){ show('wgResult',lang==='ur'?'براہ کرم بی ایم آئی درج کریں۔':'Please enter your BMI. 🌸'); return; }
+    var range=bmi<18.5?'12.5–18 kg':(bmi<25?'11.5–16 kg':(bmi<30?'7–11.5 kg':'5–9 kg'));
+    show('wgResult', lang==='ur'
+      ? '📈 تجویز کردہ کل وزن: <b>'+range+'</b><br>زیادہ تر وزن دوسری اور تیسری سہ ماہی میں بڑھتا ہے۔'
+      : '📈 Generally recommended total gain: <b>'+range+'</b><br>Most gain comes in the 2nd and 3rd trimesters, steady and gradual.');
+  });
+
+  /* Vaccination */
+  if($('vacBtn')) $('vacBtn').addEventListener('click',function(){
+    var v=$('vacDob').value; if(!v){ needDate('vacResult'); return; }
+    var dob=new Date(v+'T00:00:00');
+    var miles=[[0,'At birth — BCG, OPV-0, Hep-B'],[42,'6 weeks — Penta-1, OPV-1, PCV-1, Rota-1'],[70,'10 weeks — Penta-2, OPV-2, PCV-2, Rota-2'],[98,'14 weeks — Penta-3, OPV-3, PCV-3, IPV'],[270,'9 months — Measles-1'],[450,'15 months — Measles-2']];
+    var html='💉 <b>'+(lang==='ur'?'ٹیکوں کے مراحل':'Vaccination milestones')+':</b><br>';
+    miles.forEach(function(m){ html+='• <b>'+fmtD(addDays(dob,m[0]))+'</b> — '+m[1]+'<br>'; });
+    html+='<a target="_blank" rel="noopener" style="color:#9d174d;text-decoration:underline" href="'+waLink('Assalamualaikum Noor Clinic, please confirm my baby vaccination schedule. Birth date: '+v)+'">'+(lang==='ur'?'واٹس ایپ پر تصدیق کریں':'Confirm on WhatsApp')+'</a>';
+    show('vacResult',html);
+  });
+
+  /* Hospital bag */
+  function bagUpdate(){
+    var boxes=document.querySelectorAll('#bagList input[type=checkbox]');
+    var done=0,left=[];
+    boxes.forEach(function(b){
+      if(b.checked) done++;
+      else left.push(b.parentElement.textContent.trim());
+    });
+    var pct=boxes.length?Math.round(done/boxes.length*100):0;
+    $('bagBar').style.width=pct+'%'; $('bagPct').textContent=pct+'%';
+    var msg=pct===100
+      ? 'Assalamualaikum Noor Clinic, my hospital bag is 100% packed and ready. Please guide me for admission.'
+      : 'Assalamualaikum Noor Clinic, I am packing my hospital bag ('+pct+'% done). Still to pack: '+left.join(', ')+'.';
+    $('bagWa').href=waLink(msg);
+  }
+  document.querySelectorAll('#bagList input[type=checkbox]').forEach(function(b){ b.addEventListener('change',bagUpdate); });
+  if($('bagList')) bagUpdate();
+
+  /* Water */
+  if($('watBtn')) $('watBtn').addEventListener('click',function(){
+    var w=parseFloat($('watW').value);
+    if(!w){ show('watResult',lang==='ur'?'براہ کرم وزن درج کریں۔':'Please enter your weight. 🌸'); return; }
+    var litres=(w*0.033), glasses=Math.round(litres*1000/250);
+    show('watResult', lang==='ur'
+      ? '💧 تقریباً <b>'+litres.toFixed(1)+' لیٹر</b> روزانہ — یعنی <b>'+glasses+' گلاس</b> (250 ملی لیٹر فی گلاس)۔'
+      : '💧 About <b>'+litres.toFixed(1)+' litres</b> a day — roughly <b>'+glasses+' glasses</b> (250 ml each). Sip through the day. 🌸');
+  });
+
+  /* Period tracker */
+  if($('perBtn')) $('perBtn').addEventListener('click',function(){
+    var v=$('perLmp').value; if(!v){ needDate('perResult'); return; }
+    var cycle=Math.max(21,Math.min(40,parseInt($('perCycle').value,10)||28));
+    var lmp=new Date(v+'T00:00:00'), html='🌙 <b>'+(lang==='ur'?'اگلی متوقع تاریخیں':'Next expected periods')+':</b><br>';
+    for(var i=1;i<=3;i++) html+='• <b>'+fmtD(addDays(lmp,cycle*i))+'</b><br>';
+    show('perResult',html);
+  });
+
+  /* Reminder maker */
+  if($('remBtn')) $('remBtn').addEventListener('click',function(){
+    var d=$('remDate').value; if(!d){ needDate('remResult'); return; }
+    var t=$('remTime').value||'11:00', svc=$('remSvc').value;
+    var msg='Assalamualaikum Noor Clinic, please remind me about my '+svc+' on '+d+' at '+t+'. JazakAllah.';
+    show('remResult','🔔 <b>'+svc+'</b><br>📅 '+fmtD(new Date(d+'T00:00:00'))+' • 🕐 '+t+
+      '<br><a target="_blank" rel="noopener" style="color:#9d174d;text-decoration:underline" href="'+waLink(msg)+'">'+(lang==='ur'?'واٹس ایپ پر یاد دہانی بھیجیں':'Send reminder request on WhatsApp')+'</a>');
+  });
+
+  /* Symptom navigator (guidance only, no diagnosis) */
+  var symGuide={
+    nausea:{en:'🤢 Small frequent meals, ginger tea and rest often help. If you cannot keep fluids down for 24 hours, book a visit or call us.',ur:'🤢 تھوڑا تھوڑا کھانا، ادرک کی چائے اور آرام مدد کرتا ہے۔ اگر 24 گھنٹے پانی نہ رکے تو ملاقات بک کریں یا کال کریں۔',red:false},
+    backpain:{en:'🦴 Gentle walking, warm compress and good posture help. Severe or one-sided pain with fever needs a visit.',ur:'🦴 ہلکی چہل قدمی، گرم ٹکور اور درست نشست مدد کرتی ہے۔ شدید درد یا بخار ہو تو معائنہ ضروری ہے۔',red:false},
+    swelling:{en:'🦶 Rest with feet raised and drink water. Sudden swelling of face/hands with headache is a red flag — call at once.',ur:'🦶 پاؤں اونچے رکھ کر آرام کریں اور پانی پئیں۔ چہرے/ہاتھوں کی اچانک سوجن اور سر درد خطرہ ہے — فوراً کال کریں۔',red:false},
+    headache:{en:'🤕 Rest in a quiet dark room and drink water. Severe headache, vision changes or high BP — call immediately.',ur:'🤕 پرسکون کمرے میں آرام اور پانی پئیں۔ شدید سر درد، نظر کی تبدیلی یا بلند بلڈ پریشر — فوراً کال کریں۔',red:false},
+    fever:{en:'🌡️ Fever in pregnancy should always be checked. Call Noor Clinic today for guidance.',ur:'🌡️ حمل میں بخار ہمیشہ چیک ہونا چاہیے۔ آج ہی نور کلینک کال کریں۔',red:false},
+    bleeding:{en:'🩸 RED FLAG: Any bleeding in pregnancy needs immediate care. Call 051 2362908 now or come to Noor Clinic at once.',ur:'🩸 خطرہ: حمل میں خون آنا فوری دیکھ بھال مانگتا ہے۔ ابھی 051 2362908 پر کال کریں یا فوراً نور کلینک آئیں۔',red:true},
+    lessmove:{en:'👣 RED FLAG: Baby moving much less than usual needs same-day checking. Call 051 2362908 now — do not wait till morning.',ur:'👣 خطرہ: بچے کی حرکت معمول سے بہت کم ہو تو اسی دن معائنہ ضروری ہے۔ ابھی 051 2362908 پر کال کریں۔',red:true},
+    water:{en:'💦 RED FLAG: Water leaking before labour needs immediate care. Note the colour/time and call 051 2362908 now.',ur:'💦 خطرہ: درد سے پہلے پانی آنا فوری دیکھ بھال مانگتا ہے۔ رنگ اور وقت نوٹ کریں اور ابھی 051 2362908 پر کال کریں۔',red:true}
+  };
+  document.querySelectorAll('#symChips button').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      document.querySelectorAll('#symChips button').forEach(function(b){b.classList.remove('on')});
+      btn.classList.add('on');
+      var g=symGuide[btn.getAttribute('data-sym')];
+      show('symResult',(g.red?'<b style="color:#b91c1c">':'')+g[lang]+(g.red?'</b>':''));
+    });
+  });
+
+  /* Lab report status (demo lookup, honest) */
+  if($('labBtn')) $('labBtn').addEventListener('click',function(){
+    var tok=($('labToken').value||'').trim().toUpperCase();
+    if(!tok){ show('labResult',lang==='ur'?'براہ کرم لیب ٹوکن درج کریں۔':'Please enter your lab token. 🌸'); return; }
+    var msg='Assalamualaikum Noor Clinic, please share my lab report status. Token: '+tok;
+    show('labResult','🧪 '+(lang==='ur'?'ٹوکن':'Token')+': <b>'+tok+'</b><br>'+
+      (lang==='ur'?'آپ کی رپورٹ کی حتمی تصدیق کلینک سے ہوگی۔':'Final confirmation comes from the clinic.')+
+      '<br><a target="_blank" rel="noopener" style="color:#9d174d;text-decoration:underline" href="'+waLink(msg)+'">'+(lang==='ur'?'واٹس ایپ پر رپورٹ مانگیں':'Ask for report on WhatsApp')+'</a>');
+  });
+
+  /* Pharmacy refill */
+  if($('refBtn')) $('refBtn').addEventListener('click',function(){
+    var tabs=parseFloat($('refTabs').value),dose=parseFloat($('refDose').value);
+    if(!tabs||!dose){ show('refResult',lang==='ur'?'براہ کرم گولیاں اور خوراک درج کریں۔':'Please enter tablets and daily dose. 🌸'); return; }
+    var days=Math.floor(tabs/dose), refill=addDays(new Date(),Math.max(0,days-2)), runsOut=addDays(new Date(),days);
+    var msg='Assalamualaikum Mustafa Pharmacy (Noor Clinic G-11), please prepare my refill. I will need it by '+fmtD(refill)+'.';
+    show('refResult', (lang==='ur'
+      ? '💊 دوائی ختم ہوگی: <b>'+fmtD(runsOut)+'</b><br>🔔 ریفل کی تاریخ: <b>'+fmtD(refill)+'</b>'
+      : '💊 Medicine runs out: <b>'+fmtD(runsOut)+'</b><br>🔔 Refill by: <b>'+fmtD(refill)+'</b>')+
+      '<br><a target="_blank" rel="noopener" style="color:#9d174d;text-decoration:underline" href="'+waLink(msg)+'">'+(lang==='ur'?'واٹس ایپ پر ریفل آرڈر کریں':'Order refill on WhatsApp')+'</a>');
+  });
+
 })();
 </script>
 </body>
