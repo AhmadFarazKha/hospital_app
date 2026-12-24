@@ -187,9 +187,150 @@ footer a{font-weight:700;color:var(--gold2)}
 .ai-chips button:hover{background:var(--teal);color:#fff;transform:translateY(-2px)}
 .calc-result{display:none;margin-top:18px;background:linear-gradient(140deg,#fef3c7,#fce7f3);border-radius:18px;padding:20px;font-weight:600;line-height:1.8}
 .calc-result.show{display:block;animation:pop .45s cubic-bezier(.2,1.6,.4,1)}
+
+/* ---------- Lightning, roses & sunflowers layer ---------- */
+.hero{background:linear-gradient(135deg,#052a33 0%,var(--teal) 36%,var(--teal2) 60%,#7f1239 118%)}
+.aurora{position:absolute;inset:-25% -10%;pointer-events:none;z-index:0;opacity:.65;background:
+  radial-gradient(46% 34% at 18% 22%,rgba(20,184,166,.5),transparent 70%),
+  radial-gradient(42% 32% at 82% 16%,rgba(245,185,66,.45),transparent 70%),
+  radial-gradient(50% 38% at 68% 88%,rgba(225,29,99,.42),transparent 72%),
+  radial-gradient(36% 30% at 28% 86%,rgba(244,114,182,.34),transparent 70%);
+  filter:blur(28px);animation:auroraMove 16s ease-in-out infinite alternate}
+@keyframes auroraMove{0%{transform:translate3d(-2%,-1%,0) scale(1) rotate(0deg)}50%{transform:translate3d(2%,2%,0) scale(1.08) rotate(2deg)}100%{transform:translate3d(-1%,3%,0) scale(1.04) rotate(-2deg)}}
+.sunburst{position:absolute;top:-190px;inset-inline-end:-150px;width:560px;height:560px;border-radius:50%;pointer-events:none;z-index:0;opacity:.5;
+  background:repeating-conic-gradient(from 0deg,rgba(253,230,138,.30) 0deg 5deg,transparent 5deg 14deg);
+  -webkit-mask-image:radial-gradient(circle,#000 0%,transparent 68%);mask-image:radial-gradient(circle,#000 0%,transparent 68%);
+  animation:sunSpin 70s linear infinite}
+@keyframes sunSpin{to{transform:rotate(360deg)}}
+.bolt{position:absolute;z-index:1;pointer-events:none;filter:drop-shadow(0 0 14px rgba(253,230,138,.95)) drop-shadow(0 0 34px rgba(245,185,66,.65));opacity:0}
+.bolt path{fill:url(#boltGrad)}
+.bolt.b1{top:26px;inset-inline-end:12%;width:54px;animation:boltFlash 7s ease-in-out infinite}
+.bolt.b2{top:120px;inset-inline-start:5%;width:36px;animation:boltFlash 9s ease-in-out 2.6s infinite}
+.bolt.b3{bottom:70px;inset-inline-end:30%;width:28px;animation:boltFlash 11s ease-in-out 5s infinite}
+@keyframes boltFlash{0%,86%,100%{opacity:0;transform:translateY(-6px) scale(.96)}88%{opacity:.95}90%{opacity:.25}92%{opacity:.85}95%{opacity:0;transform:translateY(4px) scale(1.02)}}
+.hero-flash{position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(70% 60% at 78% 8%,rgba(255,248,214,.85),transparent 65%);opacity:0;animation:softFlash 7s ease-in-out infinite}
+@keyframes softFlash{0%,86%,100%{opacity:0}88%{opacity:.34}90%{opacity:.08}92%{opacity:.26}95%{opacity:0}}
+.decor-layer{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1}
+.petal{position:absolute;top:-46px;border-radius:90% 4px 90% 4px;pointer-events:none;will-change:transform,opacity;
+  background:radial-gradient(circle at 30% 30%,#fda4af 0%,#e11d48 46%,#881337 100%);
+  box-shadow:inset -3px -4px 8px rgba(76,5,25,.45),0 4px 10px rgba(136,19,55,.28);animation:petalFall linear infinite}
+.petal.rose-red{background:radial-gradient(circle at 30% 30%,#fb7185 0%,#be123c 48%,#67071f 100%)}
+.petal.rose-soft{background:radial-gradient(circle at 30% 30%,#ffe4e6 0%,#f472b6 52%,#be185d 100%)}
+@keyframes petalFall{0%{transform:translate3d(0,-46px,0) rotate(0deg);opacity:0}8%{opacity:.95}48%{transform:translate3d(var(--sway,38px),46vh,0) rotate(210deg)}100%{transform:translate3d(calc(var(--sway,38px) * -0.6),104vh,0) rotate(430deg);opacity:0}}
+.sparkle{position:absolute;pointer-events:none;color:#fde68a;text-shadow:0 0 10px rgba(253,230,138,.95),0 0 22px rgba(245,185,66,.7);animation:twinkle ease-in-out infinite;line-height:1}
+@keyframes twinkle{0%,100%{opacity:.12;transform:scale(.65) rotate(0deg)}50%{opacity:1;transform:scale(1.22) rotate(35deg)}}
+.firefly{position:absolute;width:7px;height:7px;border-radius:50%;pointer-events:none;background:#fef9c3;
+  box-shadow:0 0 12px 4px rgba(253,224,71,.75),0 0 30px 10px rgba(245,185,66,.32);animation:fireflyFloat ease-in-out infinite alternate}
+@keyframes fireflyFloat{0%{transform:translate(0,0);opacity:.25}35%{opacity:1}65%{transform:translate(26px,-34px);opacity:.55}100%{transform:translate(-18px,-58px);opacity:.95}}
+.flower-decor{position:absolute;z-index:1;pointer-events:none;filter:drop-shadow(0 12px 22px rgba(0,0,0,.30))}
+.flower-decor.rose-hero{width:150px;bottom:-34px;inset-inline-end:2.5%;animation:flowerSway 6s ease-in-out infinite}
+.flower-decor.rose-hero2{width:92px;top:34px;inset-inline-start:1.5%;animation:flowerSway 7.5s ease-in-out -2s infinite}
+.flower-decor.sun-hero{width:138px;top:-30px;inset-inline-end:15%;animation:sunSway 9s ease-in-out infinite}
+.flower-decor.sun-hero2{width:84px;bottom:26px;inset-inline-start:3%;animation:sunSway 8s ease-in-out -3s infinite}
+@keyframes flowerSway{0%,100%{transform:rotate(-4deg) translateY(0)}50%{transform:rotate(4deg) translateY(-9px)}}
+@keyframes sunSway{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(9deg) scale(1.04)}}
+.hero h1{text-shadow:0 4px 34px rgba(0,0,0,.30)}
+.hero h1 .shine{background:linear-gradient(100deg,#f59e0b,#fde68a 28%,#fff7ed 46%,#f472b6 66%,#fde68a);background-size:220% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 4.5s linear infinite;filter:drop-shadow(0 0 16px rgba(245,185,66,.35))}
+.btn{position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;top:0;bottom:0;width:46%;left:-70%;transform:skewX(-22deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);transition:left .65s ease;pointer-events:none}
+.btn:hover::after{left:125%}
+h2.sec .grad-text{background:linear-gradient(100deg,var(--rose),#b91c1c 34%,var(--gold) 58%,var(--rose2));background-size:220% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+.card:hover,.achieve .acard:hover{box-shadow:0 22px 48px rgba(11,85,99,.18),0 0 0 2px rgba(245,185,66,.55),0 0 28px rgba(225,29,99,.24)}
+.fatima{position:relative;overflow:hidden;background:linear-gradient(145deg,#fff 55%,#fff1f2 82%,#fef3c7)}
+.fatima .flower-decor.rose-fatima{width:118px;top:-26px;inset-inline-end:-18px;opacity:.95;animation:flowerSway 7s ease-in-out infinite}
+.fatima .flower-decor.sun-fatima{width:96px;bottom:-24px;inset-inline-start:-14px;opacity:.95;animation:sunSway 9s ease-in-out infinite}
+.mono{box-shadow:0 22px 45px rgba(225,29,99,.35),0 0 0 8px rgba(253,230,138,.55),0 0 42px rgba(245,185,66,.55)}
+.flower-divider{display:flex;align-items:center;justify-content:center;gap:14px;margin:8px auto 4px;pointer-events:none}
+.flower-divider::before,.flower-divider::after{content:"";height:3px;width:min(180px,28vw);border-radius:99px;background:linear-gradient(90deg,transparent,var(--rose),var(--gold),transparent)}
+.flower-divider svg{width:52px;height:52px;filter:drop-shadow(0 8px 14px rgba(225,29,99,.30))}
+.flower-divider .sun-mini{animation:sunSway 8s ease-in-out infinite}
+.flower-divider .rose-mini{animation:flowerSway 6s ease-in-out infinite}
+body.anim-paused .petal,body.anim-paused .sparkle,body.anim-paused .firefly,body.anim-paused .bolt,body.anim-paused .hero-flash,body.anim-paused .aurora{animation-play-state:paused}
+@media(max-width:640px){
+  .flower-decor.rose-hero{width:96px;bottom:-24px}
+  .flower-decor.sun-hero{width:92px;inset-inline-end:4%}
+  .flower-decor.rose-hero2{width:64px}
+  .flower-decor.sun-hero2{width:60px}
+  .sunburst{width:360px;height:360px;top:-140px;inset-inline-end:-120px}
+  .bolt.b1{width:38px}.bolt.b2{width:26px}
+  .fatima .flower-decor.rose-fatima{width:82px}
+  .fatima .flower-decor.sun-fatima{width:68px}
+}
+@media(prefers-reduced-motion:reduce){
+  .aurora,.sunburst,.bolt,.hero-flash,.petal,.sparkle,.firefly,.flower-decor,.flower-divider svg,
+  .hero h1 .shine,h2.sec .grad-text,.orb,.logo .flower,.mono,.ai-fab{animation:none !important}
+  .bolt,.hero-flash,.petal{display:none !important}
+  .btn::after{display:none}
+  html{scroll-behavior:auto}
+}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="boltGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffbeb"/><stop offset=".55" stop-color="#fde68a"/><stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+    <radialGradient id="roseOuter" cx="42%" cy="38%" r="72%">
+      <stop offset="0" stop-color="#fb7185"/><stop offset=".55" stop-color="#e11d48"/><stop offset="1" stop-color="#881337"/>
+    </radialGradient>
+    <radialGradient id="roseInner" cx="45%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#fecdd3"/><stop offset=".5" stop-color="#f43f5e"/><stop offset="1" stop-color="#9f1239"/>
+    </radialGradient>
+    <linearGradient id="leafGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#065f46"/>
+    </linearGradient>
+    <radialGradient id="sunPetal" cx="50%" cy="88%" r="90%">
+      <stop offset="0" stop-color="#f59e0b"/><stop offset=".62" stop-color="#fbbf24"/><stop offset="1" stop-color="#fde68a"/>
+    </radialGradient>
+    <radialGradient id="sunCentre" cx="42%" cy="38%" r="75%">
+      <stop offset="0" stop-color="#92400e"/><stop offset=".65" stop-color="#78350f"/><stop offset="1" stop-color="#451a03"/>
+    </radialGradient>
+    <symbol id="roseBloom" viewBox="0 0 120 120">
+      <path d="M24 88 C8 78 6 58 14 46 C28 50 40 62 42 78 C36 88 30 92 24 88Z" fill="url(#leafGrad)"/>
+      <path d="M96 88 C112 78 114 58 106 46 C92 50 80 62 78 78 C84 88 90 92 96 88Z" fill="url(#leafGrad)"/>
+      <path d="M60 108 C58 92 58 82 60 70" stroke="#065f46" stroke-width="5" stroke-linecap="round" fill="none"/>
+      <g fill="url(#roseOuter)">
+        <ellipse cx="60" cy="30" rx="21" ry="25"/>
+        <ellipse cx="34" cy="48" rx="22" ry="20" transform="rotate(-38 34 48)"/>
+        <ellipse cx="86" cy="48" rx="22" ry="20" transform="rotate(38 86 48)"/>
+        <ellipse cx="42" cy="72" rx="21" ry="18" transform="rotate(24 42 72)"/>
+        <ellipse cx="78" cy="72" rx="21" ry="18" transform="rotate(-24 78 72)"/>
+      </g>
+      <g fill="url(#roseInner)">
+        <ellipse cx="60" cy="42" rx="16" ry="18"/>
+        <ellipse cx="45" cy="58" rx="15" ry="14" transform="rotate(-30 45 58)"/>
+        <ellipse cx="75" cy="58" rx="15" ry="14" transform="rotate(30 75 58)"/>
+        <circle cx="60" cy="58" r="14"/>
+      </g>
+      <path d="M49 58 C49 49 58 44 65 48 C73 52 72 63 64 66 C57 69 51 64 53 57 C55 51 62 50 65 54" fill="none" stroke="#881337" stroke-width="3.4" stroke-linecap="round"/>
+      <path d="M38 36 C46 27 56 24 65 27" fill="none" stroke="#fecdd3" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+    </symbol>
+    <symbol id="sunflowerBloom" viewBox="0 0 120 120">
+      <g fill="url(#sunPetal)">
+        <ellipse cx="60" cy="22" rx="10" ry="24"/>
+        <ellipse cx="60" cy="22" rx="10" ry="24" transform="rotate(30 60 60)"/>
+        <ellipse cx="60" cy="22" rx="10" ry="24" transform="rotate(60 60 60)"/>
+        <ellipse cx="60" cy="22" rx="10" ry="24" transform="rotate(90 60 60)"/>
+        <ellipse cx="60" cy="22" rx="10" ry="24" transform="rotate(120 60 60)"/>
+        <ellipse cx="60" cy="22" rx="10" ry="24" transform="rotate(150 60 60)"/>
+        <ellipse cx="60" cy="22" rx="10" ry="24" transform="rotate(180 60 60)"/>
+        <ellipse cx="60" cy="22" rx="10" ry="24" transform="rotate(210 60 60)"/>
+        <ellipse cx="60" cy="22" rx="10" ry="24" transform="rotate(240 60 60)"/>
+        <ellipse cx="60" cy="22" rx="10" ry="24" transform="rotate(270 60 60)"/>
+        <ellipse cx="60" cy="22" rx="10" ry="24" transform="rotate(300 60 60)"/>
+        <ellipse cx="60" cy="22" rx="10" ry="24" transform="rotate(330 60 60)"/>
+      </g>
+      <circle cx="60" cy="60" r="25" fill="url(#sunCentre)"/>
+      <g fill="#fbbf24" opacity=".85">
+        <circle cx="49" cy="51" r="2.4"/><circle cx="60" cy="47" r="2.4"/><circle cx="71" cy="51" r="2.4"/>
+        <circle cx="46" cy="62" r="2.4"/><circle cx="57" cy="59" r="2.4"/><circle cx="68" cy="62" r="2.4"/>
+        <circle cx="52" cy="72" r="2.4"/><circle cx="64" cy="72" r="2.4"/>
+      </g>
+      <circle cx="60" cy="60" r="25" fill="none" stroke="#f59e0b" stroke-width="2.5" opacity=".65"/>
+    </symbol>
+  </defs>
+</svg>
 
 <header>
   <div class="wrap nav">
@@ -205,6 +346,17 @@ footer a{font-weight:700;color:var(--gold2)}
 </header>
 
 <div class="hero" id="top">
+  <div class="aurora" aria-hidden="true"></div>
+  <div class="sunburst" aria-hidden="true"></div>
+  <div class="hero-flash" aria-hidden="true"></div>
+  <svg class="bolt b1" viewBox="0 0 60 120" aria-hidden="true"><path d="M38 2 L10 66 L28 66 L18 118 L52 46 L33 46 Z"/></svg>
+  <svg class="bolt b2" viewBox="0 0 60 120" aria-hidden="true"><path d="M38 2 L10 66 L28 66 L18 118 L52 46 L33 46 Z"/></svg>
+  <svg class="bolt b3" viewBox="0 0 60 120" aria-hidden="true"><path d="M38 2 L10 66 L28 66 L18 118 L52 46 L33 46 Z"/></svg>
+  <svg class="flower-decor sun-hero" viewBox="0 0 120 120" aria-hidden="true"><use href="#sunflowerBloom"/></svg>
+  <svg class="flower-decor rose-hero2" viewBox="0 0 120 120" aria-hidden="true"><use href="#roseBloom"/></svg>
+  <svg class="flower-decor rose-hero" viewBox="0 0 120 120" aria-hidden="true"><use href="#roseBloom"/></svg>
+  <svg class="flower-decor sun-hero2" viewBox="0 0 120 120" aria-hidden="true"><use href="#sunflowerBloom"/></svg>
+  <div class="decor-layer" id="heroDecor" aria-hidden="true"></div>
   <div class="orb a"></div><div class="orb b"></div><div class="orb c"></div>
   <div class="wrap">
     <span class="badge"><span class="dot"></span><span data-en="Bani Gala • G-11 Markaz, Islamabad" data-ur="بنی گالہ • جی الیون مرکز، اسلام آباد">Bani Gala • G-11 Markaz, Islamabad</span></span>
@@ -229,6 +381,7 @@ footer a{font-weight:700;color:var(--gold2)}
 
 <section id="services">
   <div class="wrap">
+    <div class="flower-divider" aria-hidden="true"><svg class="rose-mini" viewBox="0 0 120 120"><use href="#roseBloom"/></svg><svg class="sun-mini" viewBox="0 0 120 120"><use href="#sunflowerBloom"/></svg><svg class="rose-mini" viewBox="0 0 120 120"><use href="#roseBloom"/></svg></div>
     <h2 class="sec reveal"><span data-en="Our" data-ur="ہماری">Our</span> <span class="grad-text" data-en="services" data-ur="خدمات">services</span></h2>
     <p class="sub reveal" data-en="Choose your nearest location — services and booking update together." data-ur="اپنا قریبی مقام منتخب کریں — خدمات اور بکنگ ساتھ ساتھ اپڈیٹ ہوں گی۔">Choose your nearest location — services and booking update together.</p>
     <div class="switcher reveal" role="tablist">
@@ -329,9 +482,12 @@ footer a{font-weight:700;color:var(--gold2)}
 
 <section id="doctors" style="padding-top:10px">
   <div class="wrap">
+    <div class="flower-divider" aria-hidden="true"><svg class="sun-mini" viewBox="0 0 120 120"><use href="#sunflowerBloom"/></svg><svg class="rose-mini" viewBox="0 0 120 120"><use href="#roseBloom"/></svg><svg class="sun-mini" viewBox="0 0 120 120"><use href="#sunflowerBloom"/></svg></div>
     <h2 class="sec reveal"><span data-en="Meet" data-ur="ملاقات کریں">Meet</span> <span class="grad-text" data-en="Dr. Fatima" data-ur="ڈاکٹر فاطمہ سے">Dr. Fatima</span></h2>
     <p class="sub reveal" data-en="The heart behind Noor Clinic &amp; Maternity Centre." data-ur="نور کلینک و میٹرنٹی سینٹر کے پیچھے دل کی دھڑکن۔">The heart behind Noor Clinic &amp; Maternity Centre.</p>
     <div class="fatima reveal">
+      <svg class="flower-decor rose-fatima" viewBox="0 0 120 120" aria-hidden="true"><use href="#roseBloom"/></svg>
+      <svg class="flower-decor sun-fatima" viewBox="0 0 120 120" aria-hidden="true"><use href="#sunflowerBloom"/></svg>
       <div class="mono">FM</div>
       <div>
         <h3>Dr. Fatima Mashal</h3>
@@ -384,6 +540,7 @@ footer a{font-weight:700;color:var(--gold2)}
 
 <section id="lab" style="padding-top:10px">
   <div class="wrap">
+    <div class="flower-divider" aria-hidden="true"><svg class="rose-mini" viewBox="0 0 120 120"><use href="#roseBloom"/></svg><svg class="sun-mini" viewBox="0 0 120 120"><use href="#sunflowerBloom"/></svg><svg class="rose-mini" viewBox="0 0 120 120"><use href="#roseBloom"/></svg></div>
     <h2 class="sec reveal"><span data-en="Lab, pharmacy &amp;" data-ur="لیب، فارمیسی اور">Lab, pharmacy &amp;</span> <span class="grad-text" data-en="smart tools" data-ur="سمارٹ سہولتیں">smart tools</span></h2>
     <p class="sub reveal" data-en="Small automations that save your time and your trips." data-ur="چھوٹی سہولتیں جو آپ کا وقت اور چکر بچائیں۔">Small automations that save your time and your trips.</p>
     <div class="grid c3">
@@ -656,6 +813,50 @@ footer a{font-weight:700;color:var(--gold2)}
       }, 650);
     });
   });
+
+  /* Lightning garden: falling red-rose petals, sparkles & fireflies (capped, gentle) */
+  var decor = document.getElementById('heroDecor');
+  var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(decor && !reduced){
+    var petalCount = window.innerWidth < 640 ? 14 : 22;
+    var tones = ['', ' rose-red', ' rose-soft'];
+    for(var i = 0; i < petalCount; i++){
+      var petal = document.createElement('span');
+      petal.className = 'petal' + tones[i % tones.length];
+      var size = 13 + Math.random() * 17;
+      petal.style.width = size + 'px';
+      petal.style.height = (size * 1.28) + 'px';
+      petal.style.left = (Math.random() * 98) + '%';
+      petal.style.setProperty('--sway', ((Math.random() * 90) - 45) + 'px');
+      petal.style.animationDuration = (9 + Math.random() * 9) + 's';
+      petal.style.animationDelay = (-Math.random() * 16) + 's';
+      petal.style.opacity = '0';
+      decor.appendChild(petal);
+    }
+    for(var s = 0; s < 20; s++){
+      var spark = document.createElement('span');
+      spark.className = 'sparkle';
+      spark.textContent = '✦';
+      spark.style.left = (Math.random() * 97) + '%';
+      spark.style.top = (Math.random() * 88) + '%';
+      spark.style.fontSize = (10 + Math.random() * 16) + 'px';
+      spark.style.animationDuration = (2.2 + Math.random() * 3.4) + 's';
+      spark.style.animationDelay = (-Math.random() * 4) + 's';
+      decor.appendChild(spark);
+    }
+    for(var f = 0; f < 12; f++){
+      var fly = document.createElement('span');
+      fly.className = 'firefly';
+      fly.style.left = (Math.random() * 96) + '%';
+      fly.style.top = (18 + Math.random() * 74) + '%';
+      fly.style.animationDuration = (4.5 + Math.random() * 5) + 's';
+      fly.style.animationDelay = (-Math.random() * 6) + 's';
+      decor.appendChild(fly);
+    }
+    document.addEventListener('visibilitychange', function(){
+      document.body.classList.toggle('anim-paused', document.hidden);
+    });
+  }
 })();
 </script>
 </body>
