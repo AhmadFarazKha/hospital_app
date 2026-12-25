@@ -1,0 +1,10 @@
+{
+  "name": "Noor Clinic & Maternity Centre",
+  "short_name": "Noor Clinic",
+  "description": "Bani Gala and G-11 Markaz, Islamabad. Smart token booking, Noor Mother Journey and mother tools.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fff8f5",
+  "theme_color": "#0b5563",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
